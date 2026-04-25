@@ -1,0 +1,7 @@
+*.pth
+datasets/
+models/
+logs/
+results/
+__pycache__/
+*.pyc
